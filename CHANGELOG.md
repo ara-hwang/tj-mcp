@@ -4,6 +4,12 @@ All notable changes are documented here. Format loosely follows [Keep a Changelo
 
 ## [Unreleased]
 
+### Security
+
+- 런타임 의존성 최소 버전 상향: `zod` ^4.6.7 (GHSA-mrhx-c7xc-m3w5)
+- `package-lock.json` 갱신으로 전이 의존성 보안 수정 반영: `undici`, `cross-spawn`, `body-parser`, `qs`, `hono`, `@hono/node-server`, `fast-uri`, `ip-address`, `minimatch`, `typescript-eslint` 계열
+- `css-what` 알림(moderate)은 남음: `cheerio` 1.2.0 → `cheerio-select` 2.1.0이 아직 `css-what` 6에 묶여 있음. 세 권고 모두 신뢰할 수 없는 셀렉터를 파싱·직렬화할 때의 문제이고, 이 패키지는 코드에 고정된 셀렉터만 씀
+
 ## [1.3.0] - 2026-10-05
 
 ### Changed

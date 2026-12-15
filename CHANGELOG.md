@@ -4,6 +4,8 @@ All notable changes are documented here. Format loosely follows [Keep a Changelo
 
 ## [Unreleased]
 
+## [1.3.1] - 2026-12-15
+
 ### Security
 
 - 런타임 의존성 최소 버전 상향: `zod` ^4.6.7 (GHSA-mrhx-c7xc-m3w5)
